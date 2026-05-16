@@ -1,3 +1,10 @@
+# Not currently used
+#
+# Added to test recreating the error with a mock email server, but since smtp4dev
+# doesn't handle the smtpd_recipient_limit config option, or return errors if you
+# exceed this value, this doesn't help with recreating the issue.
+#
+# See the mock server started by the unit test using SubEthaSMTP instead.
 name: javamail-test
 
 services:
